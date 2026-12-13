@@ -3,14 +3,14 @@
 
 package:
   name: r-set6
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://raphaels1.r-universe.dev/src/contrib/set6_{{ version }}.tar.gz
   sha256: 5b52d6e4c8bfa86d36da54fae308089dc518422cb0b3cd16df499c34a2197d4d
 
 build:
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
